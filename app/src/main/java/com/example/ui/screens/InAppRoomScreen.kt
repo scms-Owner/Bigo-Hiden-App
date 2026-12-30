@@ -93,8 +93,10 @@ private const val DESKTOP_USER_AGENT =
 /**
  * In-app Read-Only Public Room Viewer.
  *
- * Defaults to standard Desktop Site mode so BIGO's official desktop web portal can show
- * public broadcasts without forcing mobile app downloads or external browser redirects.
+ * This embeds BIGO's own public HTTPS page; playback is controlled by BIGO's web player and
+ * may be unavailable if BIGO requires a login or blocks this WebView. No private API, HLS
+ * extraction, token/fingerprint reproduction, or access-control bypass is used.
+ * Defaults to standard Desktop Site mode so public broadcasts can be viewed when BIGO permits.
  *
  * Memory & Renderer Stability:
  * - Lifecycle-aware onPause() / onResume() forwarding
