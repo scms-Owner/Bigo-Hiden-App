@@ -1,8 +1,25 @@
 <?xml version="1.0" encoding="utf-8"?>
-<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
-    <item
-        android:width="66dp"
-        android:height="66dp"
-        android:drawable="@drawable/ic_launcher_art"
-        android:gravity="center" />
-</layer-list>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#D9B2FF"
+        android:strokeWidth="4"
+        android:pathData="M54,12 C30,12 12,30 12,54 C12,78 30,96 54,96 C78,96 96,78 96,54 C96,30 78,12 54,12 Z" />
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="5"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M20,54 C29,40 41,33 54,33 C67,33 79,40 88,54 C79,68 67,75 54,75 C41,75 29,68 20,54 Z" />
+    <path
+        android:fillColor="#B45CFF"
+        android:pathData="M54,42 C47.4,42 42,47.4 42,54 C42,60.6 47.4,66 54,66 C60.6,66 66,60.6 66,54 C66,47.4 60.6,42 54,42 Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,49 C51.2,49 49,51.2 49,54 C49,56.8 51.2,59 54,59 C56.8,59 59,56.8 59,54 C59,51.2 56.8,49 54,49 Z" />
+</vector>
