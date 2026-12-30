@@ -1,0 +1,6 @@
+{
+  "name": "SOHAN BIGO LIVE OBSERVER",
+  "description": "Independent read-only native Android observer for public BIGO LIVE IDs and invitation links with Bengali and English support.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
