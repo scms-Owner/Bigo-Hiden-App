@@ -96,7 +96,7 @@ private const val DESKTOP_USER_AGENT =
  * This embeds BIGO's own public HTTPS page; playback is controlled by BIGO's web player and
  * may be unavailable if BIGO requires a login or blocks this WebView. No private API, HLS
  * extraction, token/fingerprint reproduction, or access-control bypass is used.
- * Defaults to standard Desktop Site mode so public broadcasts can be viewed when BIGO permits.
+ * Defaults to a mobile browser profile so BIGO can present its mobile guest experience when BIGO permits.
  *
  * Memory & Renderer Stability:
  * - Lifecycle-aware onPause() / onResume() forwarding
@@ -127,7 +127,7 @@ fun InAppRoomScreen(
     var rendererCrashed by remember { mutableStateOf(false) }
     var errorMessage by remember { mutableStateOf<String?>(null) }
     var isFullscreen by remember { mutableStateOf(false) }
-    var isDesktopMode by remember { mutableStateOf(true) }
+    var isDesktopMode by remember { mutableStateOf(false) }
 
     var webViewInstanceKey by remember { mutableIntStateOf(0) }
     var useSoftwareLayer by remember { mutableStateOf(false) }
@@ -401,10 +401,10 @@ fun InAppRoomScreen(
                                         /* waivedWhenNotVisible = */ false,
                                     )
                                 }
-                                // Ephemeral Incognito privacy: block persistent & third-party cookies
-                                CookieManager.getInstance().setAcceptCookie(false)
+                                // Allow first-party session cookies so BIGO can establish its normal public/guest
+                                // web session. Third-party cookies remain blocked; no account is signed in.
+                                CookieManager.getInstance().setAcceptCookie(true)
                                 CookieManager.getInstance().setAcceptThirdPartyCookies(this, false)
-                                clearSessionPrivacyData()
 
                                 settings.apply {
                                     javaScriptEnabled = true
